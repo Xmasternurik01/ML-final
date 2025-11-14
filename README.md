@@ -93,7 +93,3 @@ The machine learning model was pre-trained and saved in the `news_classifier_ru.
 It uses TF-IDF features and a classification algorithm to predict the topic of a Russian news snippet.
 
 ---
-
-## ⭐️ Support the Project
-
-If you like this project, feel free to ⭐️ it on GitHub!
